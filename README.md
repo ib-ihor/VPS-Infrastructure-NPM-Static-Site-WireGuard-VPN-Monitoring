@@ -80,5 +80,3 @@ docker compose up -d
    ```
 
 ---
-
-
